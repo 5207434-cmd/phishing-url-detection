@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing URL Detector</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Phishing URL Detector</h1>
+
+        <p class="description">
+            Check a URL for suspicious characteristics.
+        </p>
+
+        <form id="url-form">
+            <label for="url-input">Enter a URL</label>
+
+            <input
+                type="text"
+                id="url-input"
+                placeholder="https://example.com"
+                required
+            >
+
+            <button type="submit" id="check-button">
+                Check URL
+            </button>
+        </form>
+
+        <section id="result" aria-live="polite" hidden>
+            <h2>Analysis Result</h2>
+            <p id="result-message"></p>
+            <pre id="result-details"></pre>
+        </section>
+    </main>
+</body>
+</html>
